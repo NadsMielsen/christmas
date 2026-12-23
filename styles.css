@@ -242,6 +242,38 @@ h1 {
   outline-offset: 2px;
 }
 
+.book-note {
+  margin: 12px auto 0;
+  max-width: 34ch;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: #6a746f;
+}
+
+.address-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(31, 77, 58, 0.28);
+  text-underline-offset: 3px;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.address-link:hover {
+  color: var(--pine);
+  text-decoration-color: rgba(31, 77, 58, 0.75);
+}
+
+.address-link:focus-visible {
+  outline: 3px solid rgba(200, 169, 106, 0.5);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.address-arrow {
+  font-size: 0.82em;
+  color: #6a7a72;
+}
+
 .meta {
   margin-top: 22px;
   padding-top: 16px;
